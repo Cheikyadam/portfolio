@@ -6,8 +6,8 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v2
-      - uses: actions/setup-node@v2
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: '22'
       
@@ -21,7 +21,7 @@ jobs:
       - run: ng build --base-href "/"
       
       - name: Add CNAME file
-        run: echo "portfolio.cheikyadam.me" > dist/browser/CNAME
+        run: echo "portfolio.cheikydev.fr" > dist/browser/CNAME
       
       - run: npx ngh --dir=dist/browser --no-silent
         env:
