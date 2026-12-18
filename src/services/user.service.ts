@@ -15,6 +15,8 @@ export class UserService{
             "Frontend",
             "ionLogoHtml5",
             [
+            "React",
+            "Next.js",
             "Angular",
             "Vue.js",
             "TypeScript",
@@ -28,14 +30,40 @@ export class UserService{
             "Backend",
             "ionServer",
             [
+            "Python / Django / DRF",
             "Node.js",
             "Express",
             "Laravel",
             "Spring Boot",
             "REST API",
-            "SQL / MySQL",
+            "SQL / PostgreSQL / MySQL",
             "NoSQL / MongoDB",
             "Swagger / OpenAPI"
+            ]
+        ),
+
+        new Skill(
+            "Mobile",
+            "ionPhonePortrait",
+            [
+            "Flutter / Dart",
+            "Kotlin",
+            "Java (Android)",
+            "Android Studio",
+            "Firebase",
+            "SQLite",
+            "Console Google Play"
+            ]
+        ),
+
+        new Skill(
+            "IA",
+            "ionSparkles",
+            [
+            "Claude (Anthropic)",
+            "Claude Code",
+            "Mistral AI",
+            "Intégration d'IA (API LLM)"
             ]
         ),
 
@@ -180,7 +208,7 @@ export class UserService{
             "Master Informatique parcours Programmation Sûreté et Sécurité (P2S)",
             ["Top 5 des Masters en Informatique et Ingénierie des Systèmes 2025 (Eduniversal)"],
             new Date(2024, 8),
-            undefined,
+            new Date(2026, 8),
             "https://galilee.univ-paris13.fr/",
             "Villetaneuse, France",
             "https://galilee.univ-paris13.fr/wp-content/uploads/fiche_master_p2s.pdf"
@@ -230,16 +258,16 @@ export class UserService{
 
     private projects = [
         new Project(
-            "Etsionenparlait.info",
+            "Le Déclic",
             `
-            Etsionenparlait.info est un site d'information responsive. Il permet aux admins de gérer les articles qui peuvent être de tout format (Audio, Video, Texte brut). Ces articles 
-            peuvent être publiés et rendus visibles à tous.
-            Développé en toute autonomie, ce projet m'a permis d'appréhender le monde du déploiement. Tout d'abord hébergé sur Hostinger, je l'ai ensuite hébergé sur un serveur
-            au travers de Docker et Nginx.
+            Le Déclic est un site d'information sur l'actualité de la RDC et de sa diaspora en France. Le site public est développé avec Next.js,
+            l'interface d'administration avec React, TypeScript et Vite, et l'API avec Django et PostgreSQL.
+            Développé en toute autonomie et déployé sur un serveur au travers de Docker et Nginx, il succède à Etsionenparlait.info,
+            une première version développée avec Laravel et hébergée sur Hostinger.
             `,
-            ["Laravel", "PHP", "Blade","MySQL", "Hostinger", "Docker", "Nginx", "Debian", "Google Ads"],
-            "etsionenparlait.png",
-            "https://etsionenparlait.info"
+            ["Next.js", "React", "TypeScript", "Vite", "Python", "Django", "PostgreSQL", "Docker", "Nginx"],
+            "ledeclic.png",
+            "https://ledeclic-info.fr"
         ),
 
         new Project(
@@ -309,26 +337,26 @@ export class UserService{
         "GANDEMA",
         "Développeur logiciel",
         "cheick-adam-gandema",
-        "",
+        undefined,
         "pp.png",
         `<p>
-            Je suis étudiant en Master 2 à l'Institut Galilée - Université Sorbonne Paris Nord (Paris XIII) -
-            Campus de Villetaneuse parcours Programmation, Sûreté et Sécurité (P2S). 
-            Passionné par la Programmation suite à mes premiers cours de Python en première année de Classes Preparatoires, je suis titulaire
-            d'un diplôme de licence en Sciences Mathématiques et Informatique avec la Mention Très Bien obtenu à 
+            Je suis développeur Full Stack, diplômé en septembre 2026 d'un Master Informatique parcours Programmation, Sûreté et Sécurité (P2S)
+            à l'Institut Galilée - Université Sorbonne Paris Nord (Paris XIII).
+            Passionné par la Programmation suite à mes premiers cours de Python en première année de Classes Preparatoires, je suis également titulaire
+            d'un diplôme de licence en Sciences Mathématiques et Informatique avec la Mention Très Bien obtenu à
             la faculté des Sciences de Tétouan (Université Abdelmalek Essaadi) au Maroc.
           </p>
           <p>
-            Fort de ces formations solides en Informatique et en Mathématiques, j'aspire et je travaille à obtenir et maitriser
-            les technologies nécessaires pour être développeur FullStack. Les technologies que j'ai les plus utilisées durant mon cursurs
-            sont Java, Python, Laravel/PHP, HTML/CSS3, etc. Conscient de l'évolution constante de la tech, je me forme quotidiennement
+            Chez Zenith RH, je développe ZenithApp, l'ATS / CRM interne, avec React / TypeScript et Django / Django REST Framework, en méthodologie Agile.
+            Les technologies que j'ai les plus utilisées sont Python / Django, React / TypeScript, Laravel / PHP, Java et Flutter.
+            Conscient de l'évolution constante de la tech, je me forme quotidiennement
             au moyen de certifications et de plateforme d'apprentissage comme OpenClassrooms.
           </p>
           <p>
             En plus de ces excellents résultats scolaires et de ma passion pour le développement logiciel, je me distingue par une envie de trouver des solutions,
-            de rechercher les meilleures et les plus simples face aux problèmes qui se présentent. Doté, d'une aisance à m'adapter aux nouvelles situations, je suis partisan 
-            du travail en équipe et du travail bien fait. Cela s'explique par ma capacité à aller vers les autres pour en savoir davantage et aussi leur communiquer mes idées. Je suis actuellement en recherche d'un stage 
-            de Fin d'Etudes de 4 à 6 mois à partir de Mars 2026 dans le domaine du développement et je serai ravi de collaborer avec vous.
+            de rechercher les meilleures et les plus simples face aux problèmes qui se présentent. Doté, d'une aisance à m'adapter aux nouvelles situations, je suis partisan
+            du travail en équipe et du travail bien fait. Cela s'explique par ma capacité à aller vers les autres pour en savoir davantage et aussi leur communiquer mes idées.
+            Je suis actuellement à la recherche d'un poste de développeur logiciel en CDI et je serai ravi de collaborer avec vous.
           </p>
         `,
         this.skills,
