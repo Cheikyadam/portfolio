@@ -57,6 +57,17 @@ export class UserService{
         ),
 
         new Skill(
+            "IA",
+            "ionSparkles",
+            [
+            "Claude (Anthropic)",
+            "Claude Code",
+            "Mistral AI",
+            "Intégration d'IA (API LLM)"
+            ]
+        ),
+
+        new Skill(
             "DevOps & Déploiement",
             "ionCloudUpload",
             [
