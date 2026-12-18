@@ -326,7 +326,7 @@ export class UserService{
         "GANDEMA",
         "Développeur logiciel",
         "cheick-adam-gandema",
-        "",
+        undefined,
         "pp.png",
         `<p>
             Je suis développeur Full Stack, diplômé en septembre 2026 d'un Master Informatique parcours Programmation, Sûreté et Sécurité (P2S)

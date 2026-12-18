@@ -11,7 +11,7 @@ export class User{
         public lastname:string,
         public jobTitle:string,
         public linkedin:string,
-        public mail:string,
+        public mail:string | undefined,
         public photoUrl:string,
         public about:string,
         public skills:Skill[],
@@ -34,8 +34,8 @@ export class User{
         return `https://github.com/${this.githubUsername}`;
     }
 
-    get mailUrl(): string {
-        return `mailto:${this.mail}`;
+    get mailUrl(): string | null {
+        return this.mail ? `mailto:${this.mail}` : null;
     }
 
     get phoneUrl(): string | null {

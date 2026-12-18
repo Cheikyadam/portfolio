@@ -33,9 +33,10 @@
             <a [href]="user.githubUrl" target="_blank" class="social-link github" aria-label="GitHub">
               <ng-icon name="ionLogoGithub" size="22"></ng-icon>
             </a>
+            @if (user.mail) {
             <a [href]="user.mailUrl" class="social-link email" aria-label="Email">
               <ng-icon name="ionMail" size="22"></ng-icon>
-            </a>
+            </a> }
             @if (user.discord) {
             <a [href]="user.discordUrl" class="social-link discord" aria-label="Discord">
               <ng-icon name="ionLogoDiscord" size="22"></ng-icon>
