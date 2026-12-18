@@ -92,6 +92,21 @@ export class UserService{
     ];
 
     private experiences = [
+        new Experience("Zenith RH",
+            "Développeur Full Stack",
+            [
+                "Maintenance et ajout de fonctionnalités sur ZenithApp, l'ATS / CRM interne, en méthodologie Agile (dailies, releases mensuelles)",
+                "Intégration de l'IA pour l'amélioration des processus internes",
+                "Réécriture et mise à jour du dashboard et des KPIs suite à une migration",
+                "Front-end React / TypeScript avec Vite et MUI, back-end Django / DRF avec PostgreSQL"
+            ],
+            ["React", "TypeScript", "Vite", "MUI", "Python", "Django", "Django REST Framework", "PostgreSQL", "Mistral AI", "Prometheus", "Grafana", "GitHub Actions", "Agile/Scrum"],
+            new Date(2026, 2),
+            undefined,
+            "https://zenith-rh.com/",
+            "Paris 08",
+        ),
+
         new Experience("Complétude",
             "Intervenant pédagogique",
             [
