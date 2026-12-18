@@ -15,4 +15,5 @@ import { User } from '../../models/user';
 
 export class Footer {
   @Input() user!:User
+  readonly currentYear = new Date().getFullYear();
 }
